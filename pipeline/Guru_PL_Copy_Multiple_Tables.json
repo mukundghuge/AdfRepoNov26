@@ -1,0 +1,40 @@
+{
+	"name": "Guru_PL_Copy_Multiple_Tables",
+	"properties": {
+		"activities": [
+			{
+				"name": "Lookup1",
+				"type": "Lookup",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"source": {
+						"type": "AzureSqlSource",
+						"sqlReaderQuery": "select concat(TABLE_SCHEMA,'.',TABLE_NAME) AS TABLE_NAME  from INFORMATION_SCHEMA.tables\nwhere table_type = 'BASE TABLE'\nAND TABLE_SCHEMA = 'SalesLT'",
+						"queryTimeout": "00:10:00",
+						"isolationLevel": "ReadUncommitted",
+						"partitionOption": "None"
+					},
+					"dataset": {
+						"referenceName": "Guru_DS_AzureSQLDB",
+						"type": "DatasetReference"
+					},
+					"firstRowOnly": false
+				}
+			}
+		],
+		"folder": {
+			"name": "Gnanaguru"
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-12-15T13:46:34Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

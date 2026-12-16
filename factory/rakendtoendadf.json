@@ -1,0 +1,25 @@
+{
+	"name": "rakendtoendadf",
+	"properties": {
+		"globalConfigurations": {
+			"mountedConfiguration": [
+				{
+					"workspaceId": "58a047d9-2938-48a4-ad37-c6c19a4c2792",
+					"artifactId": "3088e7f8-c2e7-4826-8e94-baf5b2fb3a22",
+					"type": "auto-provision"
+				}
+			]
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9c5a8e3e-230e-464f-9bb8-852fcf206633",
+		"tenantId": "58d6f5c1-9adb-4393-a73b-55c0273b4969"
+	}
+}
