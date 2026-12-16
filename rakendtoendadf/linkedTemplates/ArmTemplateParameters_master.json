@@ -1,0 +1,375 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "rakendtoendadf"
+		},
+		"ADLS_Csv_file_Source_to_Desti_B_accountKey": {
+			"value": ""
+		},
+		"Abrar2_AzureSqlDatabaseLS_password": {
+			"value": ""
+		},
+		"Aditi_AzureDataLakeStorageLS_accountKey": {
+			"value": ""
+		},
+		"Aditi_AzureSqlDatabaseLS_password": {
+			"value": ""
+		},
+		"Ambica_AzuresqldatabaseLS_password": {
+			"value": ""
+		},
+		"Ambica_adlsgen_accountKey": {
+			"value": ""
+		},
+		"AzureBlobStorage1_connectionString": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_divya_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorageLS_accountKey": {
+			"value": ""
+		},
+		"AzureSqlDatabaseLS_password": {
+			"value": ""
+		},
+		"AzureSqlDatabaseLSA_password": {
+			"value": ""
+		},
+		"AzureSqlDatabaseLSEveningBatch_password": {
+			"value": ""
+		},
+		"CopySQLfromBlob_connectionString": {
+			"value": ""
+		},
+		"GuruLSAzureSqlDB_password": {
+			"value": ""
+		},
+		"Guru_ADLS_LS_accountKey": {
+			"value": ""
+		},
+		"Kuldip_AzureDataLakeStorage_accountKey": {
+			"value": ""
+		},
+		"LS_AzureSqlDatabase_h_password": {
+			"value": ""
+		},
+		"LS_Azure_Sql_Database_Copy_password": {
+			"value": ""
+		},
+		"LS_Kuldip_SQL_password": {
+			"value": ""
+		},
+		"LS_SHIRSB_Sql_server_password": {
+			"value": ""
+		},
+		"Manoj_AzureDataLakeStorageLS_accountKey": {
+			"value": ""
+		},
+		"Manoj_AzureSqlDatabaseLS_password": {
+			"value": ""
+		},
+		"Prateek_AzureDataLakeStorage_accountKey": {
+			"value": ""
+		},
+		"Shailesh_Azure_sql_db_copy_password": {
+			"value": ""
+		},
+		"abrar_AzureDataLakeStorage1LS_accountKey": {
+			"value": ""
+		},
+		"linkedservice_inputtext_connectionString": {
+			"value": ""
+		},
+		"linkedserviceadlsgen2_A_accountKey": {
+			"value": ""
+		},
+		"linkedservicesql_A_password": {
+			"value": ""
+		},
+		"mukund_AzureDataLakeStorageLS_accountKey": {
+			"value": ""
+		},
+		"mukund_AzureSqlDatabase1_password": {
+			"value": ""
+		},
+		"rak_ls_AzureSqlDatabase_password": {
+			"value": ""
+		},
+		"sai_AzureDataLakeStorageLS_accountKey": {
+			"value": ""
+		},
+		"sai_AzureSqlDatabaseLS_password": {
+			"value": ""
+		},
+		"texttwolinkedservice_connectionString": {
+			"value": ""
+		},
+		"ADLS_Csv_file_Source_to_Desti_B_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"Aditi_AzureDataLakeStorageLS_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"Aditi_AzureSqlDatabaseLS_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"Aditi_AzureSqlDatabaseLS_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"Aditi_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"Ambica_AzuresqldatabaseLS_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"Ambica_AzuresqldatabaseLS_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"Ambica_AzuresqldatabaseLS_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"Ambica_adlsgen_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage1_divya_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageLS_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"AzureKeyVaultLS_properties_typeProperties_baseUrl": {
+			"value": "https://keyvaultdev092.vault.azure.net/"
+		},
+		"AzureSqlDatabaseLS_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"AzureSqlDatabaseLS_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"AzureSqlDatabaseLS_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"AzureSqlDatabaseLSA_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"AzureSqlDatabaseLSA_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"AzureSqlDatabaseLSA_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"AzureSqlDatabaseLSEveningBatch_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"AzureSqlDatabaseLSEveningBatch_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"AzureSqlDatabaseLSEveningBatch_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"GuruLSAzureSqlDB_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"GuruLSAzureSqlDB_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"GuruLSAzureSqlDB_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"Guru_ADLS_LS_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"Kuldip_AzureDataLakeStorage_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"Kuldip_LS_RestService_properties_typeProperties_url": {
+			"value": "https://jsonplaceholder.typicode.com/"
+		},
+		"LS_AzureSqlDatabase_h_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"LS_AzureSqlDatabase_h_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"LS_AzureSqlDatabase_h_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"LS_Azure_Sql_Database_Copy_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"LS_Azure_Sql_Database_Copy_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"LS_Azure_Sql_Database_Copy_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"LS_Kuldip_SQL_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"LS_Kuldip_SQL_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"LS_Kuldip_SQL_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"LS_Rest_API_properties_typeProperties_url": {
+			"value": "https://jsonplaceholder.typicode.com"
+		},
+		"LS_SHIRSB_Sql_server_properties_typeProperties_server": {
+			"value": "localhost"
+		},
+		"LS_SHIRSB_Sql_server_properties_typeProperties_database": {
+			"value": "master"
+		},
+		"LS_SHIRSB_Sql_server_properties_typeProperties_userName": {
+			"value": "sachin"
+		},
+		"Manoj_AzureDataLakeStorageKeyvault_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net"
+		},
+		"Manoj_AzureDataLakeStorageLS_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net"
+		},
+		"Manoj_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://keyvaultdev092.vault.azure.net/"
+		},
+		"Manoj_AzureSqlDatabaseLS_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"Manoj_AzureSqlDatabaseLS_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"Manoj_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"Manoj_AzureSqlDatabase_Keyvault_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"Manoj_AzureSqlDatabase_Keyvault_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"Manoj_RestApi_LS_properties_typeProperties_url": {
+			"value": "https://jsonplaceholder.typicode.com/"
+		},
+		"Prateek_AzureDataLakeStorage_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"Prateek_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://keyvaultdev092.vault.azure.net/"
+		},
+		"Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_database": {
+			"value": "AdventureWorks"
+		},
+		"Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"Prateek_RestServiceLS_properties_typeProperties_url": {
+			"value": "https://jsonplaceholder.typicode.com/"
+		},
+		"RestServiceLS_properties_typeProperties_url": {
+			"value": "https://jsonplaceholder.typicode.com/"
+		},
+		"Shailesh_Azure_sql_db_copy_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"Shailesh_Azure_sql_db_copy_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"Shailesh_Azure_sql_db_copy_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"Shailesh_RestAPI_LS_properties_typeProperties_url": {
+			"value": "https://jsonplaceholder.typicode.com/"
+		},
+		"abrar_AzureDataLakeStorage1LS_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"linkedserviceadlsgen2_A_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"linkedservicesql_A_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"linkedservicesql_A_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"linkedservicesql_A_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"mukund_AzureDataLakeStorageLS_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"mukund_AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"mukund_AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"mukund_AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"rak_ls_AzureSqlDatabase_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"rak_ls_AzureSqlDatabase_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"rak_ls_AzureSqlDatabase_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"sai_AzureDataLakeStorageLS_properties_typeProperties_url": {
+			"value": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"sai_AzureKeyVaultls_properties_typeProperties_baseUrl": {
+			"value": "https://keyvaultdev092.vault.azure.net/"
+		},
+		"sai_AzureSqlDatabaseLS_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"sai_AzureSqlDatabaseLS_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"sai_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"sai_AzureSqlDatabasekeyvault_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"sai_AzureSqlDatabasekeyvault_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"sai_AzureSqlDatabasekeyvault_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
